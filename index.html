@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+</head>
+<body>
+    <main class="password-card">
+        <div class="security-icon">
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+
+        <div class="card-heading">
+            <h1>Password Strength</h1>
+            <p>Create a strong password to keep your account secure</p>
+        </div>
+
+        <div class="password-field">
+            <input type="password" id="passInp" placeholder="Enter your password">
+            <i class="fa-solid fa-eye"></i>
+        </div>
+
+        <div class="strength-checker">
+            <div class="strength-meter">
+                <div class="strength-meter-fill"></div>
+            </div>
+            <div class="strength-status">
+                <span class="strength-label">Password Strength</span>
+                <span class="score">0%</span>
+            </div>
+        </div>
+
+        <div class="password-criteria">
+            <div class="criterion-lowercase">
+                <i class="fa-solid fa-check"></i>
+                <p>One lowercase letter (a-z)</p>
+            </div>
+            <div class="criterion-uppercase">
+                <i class="fa-solid fa-check"></i>
+                <p>One Uppercase letter (A-Z)</p>
+            </div>
+            <div class="criterion-number">
+                <i class="fa-solid fa-check"></i>
+                <p>One Number(0-9)</p>
+            </div>
+            <div class="criterion-length">
+                <i class="fa-solid fa-check"></i>
+                <p>Atleast 12 characters</p>
+            </div>
+            <div class="criterion-symbol">
+                <i class="fa-solid fa-check"></i>
+                <p>One special character(!@#$%&.)</p>
+            </div>
+        </div>
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

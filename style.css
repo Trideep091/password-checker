@@ -1,0 +1,166 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-family:'Times New Roman', Times, serif;
+    background-image: url(images/image.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.password-card{
+    width: 450px;
+    padding: 40px 35px;
+    border: 1px solid #475569;
+    border-radius: 28px;
+    background: #111827;
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid #475569;
+    box-shadow: 0 30px 80px #020617, inset 0 1px 0 #334155;
+     
+
+}
+.security-icon{
+    background: #1e293b;
+    width: 55px;
+    height: 55px;
+    margin-bottom: 20px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #475569;
+    border-radius: 18px;
+    box-shadow: 0 0 0 6px #3b202b, 0 10px 30px #562633;
+    transition: box-shadow 0.4s;
+}
+.security-icon i{
+    font-size: 20px;
+}
+.card-heading h1{
+    font-size: 1.65rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+.card-heading p{
+    margin: 6px 0 26px;
+    font-size: 0.92rem;
+    color: #94a3b8;
+}
+.password-field{
+    position: relative;
+}
+.password-field input{
+    width: 100%;
+    padding: 20px 52px 20px 20px; 
+    border-radius: 16px;
+    font-size: 1rem;
+    color: #fff;
+    background: #0f172a;
+    border: 1px solid #475569;
+    outline: none;
+    transition: box-shadow 0.3s, border-color 0.3s;   
+}
+.password-field input::placeholder{
+    color: #64748b;
+
+}
+input:focus{
+    border-color: #ef4444;
+    box-shadow: 0 0 0 4px #3b202b;
+}
+.password-field i{
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    font-size: 16px;
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    background: transparent;
+    color: #fff;
+
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+
+}
+.password-field i:hover{
+    background: #334155;
+}
+.strength-checker{
+    margin: 20px 0px;
+
+}
+.strength-meter{
+    margin: 20px 0px;
+    height: 10px;
+    background: #111827;
+    border-radius: 99px;
+    overflow: hidden;
+}
+.strength-meter-fill{
+    height: 100%;
+    width: 0%;
+    border-radius: 99px;
+    background: #ef4444;
+    transition: width 0.45s cubic-bezier(0.2, 0.8, 0.2,1), background 0.4s;
+    box-shadow: 0 0 14px #ef4444;
+}
+.strength-status{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.strength-label{
+    font-size: 0.88rem;
+    color: #cbd5e1;
+}
+.score{
+    font-weight: 700;
+    color: #ef4444;
+    filter: brightness(1.25);
+    transition: 0.3s;
+}
+.password-criteria{
+    display: grid;
+    gap: 11px;
+    margin-top: 22px;
+}
+.password-criteria div{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.92rem;
+    color: #94a3b8;
+    transition: 0.3s;
+}
+.password-criteria div i{
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    flex: none;
+    background: #1e293b;
+    border: 1px solid #475569;
+    transition: 0.3s;
+}
+.password-criteria div i.ok{
+    background: #22c55e;
+    border-color: #22c55e;
+    color: #fff;
+    box-shadow: 0 0 12px #16a34a;
+}
+.password-criteria div p.ok{
+    color: #fff;
+    
+}
